@@ -86,4 +86,4 @@ See `requirements.txt`
 
 ---
 
-*This project was developed as part of a PhD research portfolio. Data represents synthetic agent workflow logs for a RAG-based QA system.*
+
